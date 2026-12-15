@@ -1,0 +1,14 @@
+# Secrets
+*.env
+
+# Temp files
+*~
+*.swp
+*.bak
+*.bak.*
+
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
